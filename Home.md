@@ -1,1 +1,1 @@
-Welcome to the yes-delivery wiki!
+Welcome to the local yes-delivery wiki!
